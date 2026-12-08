@@ -42,6 +42,7 @@
     "monaco-editor": "0.44.0",
     "screenfull": "6.0.2",
     "sortablejs": "1.15.0",
+    "tdesign-vue-next": "1.20.0",
     "tippy.js": "6.3.7",
     "vue": "^3.5.13",
     "vue-content-loader": "2.0.1",
@@ -113,6 +114,7 @@
     "rolldown": "1.0.1"
   },
   "overrides": {
-    "rolldown": "1.0.1"
+    "rolldown": "1.0.1",
+    "tdesign-vue-next": "1.20.0"
   }
 }
